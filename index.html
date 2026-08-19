@@ -33,8 +33,8 @@
 
    <!-- Styles (kept both CSS files; no duplicates) -->
    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-   <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
    <link href="/assets/css/style.css" rel="stylesheet">
+   <link href="/assets/css/span-homepage.css" rel="stylesheet">
 
    <!-- Favicon & canonical + social tags -->
    <link rel="icon" type="image/svg+xml" href="assets/images/index/logo-icon-dark.ico" media="(prefers-color-scheme: light)">
@@ -58,14 +58,13 @@
 </head>
 
 <body>
-   <!-- NOTE: AOS.init moved to end-of-body so it runs after AOS script is available -->
    <nav id="navbarContainer" class="navbar navbar-expand-lg navbar-dark sticky-top">
    </nav>
 
    <a id="home"></a>
-   <section class="hero-section position-relative text-center text-white d-flex align-items-center justify-content-center"
-      style="height: 90vh;">
-      <div class="parallax-bg" aria-hidden="true"></div>
+   <div id="spanHomepage">
+   <section class="hero-section sp-hero-band text-center d-flex align-items-center justify-content-center"
+      style="min-height: 420px; padding: 3.75rem 0;">
       <div class="container position-relative z-1">
          <div class="row justify-content-center">
             <div class="col-lg-9">
@@ -75,31 +74,19 @@
                   decoding="async"
                   oncontextmenu="return false;"
                   class="img-fluid mb-4"
-                  data-aos="fade-down"
-                  data-aos-duration="1000"
                   style="max-width: 80%;"
                   width="900" height="225">
-               <h1 class="display-4 fw-bold mb-3" data-aos="fade-up" data-aos-duration="1000">Students for Patient Advocacy Nationwide</h1>
-               <p class="lead mb-4" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+               <h1 class="display-4 fw-bold mb-3">Students for Patient Advocacy Nationwide</h1>
+               <p class="lead mb-4">
                   Empowering the next generation of healthcare advocates.
                </p>
-               <div class="d-flex flex-wrap justify-content-center gap-3" data-aos="fade" data-aos-duration="2000" data-aos-delay="1000">
-                  <a href="#join" class="btn btn-outline-light btn-lg px-4 shadow-sm">Join Our Movement</a>
+               <div class="d-flex flex-wrap justify-content-center gap-3">
+                  <a href="#join" class="btn btn-outline-light btn-lg px-4">Join Our Movement</a>
                   <a href="#impact" class="btn btn-outline-light btn-lg px-4">See Our Impact</a>
                </div>
             </div>
          </div>
       </div>
-
-      <!-- Chevron Scroll Indicator -->
-      <a href="#about" class="mb-3 scroll-indicator position-absolute bottom-0 start-50 translate-middle-x text-white text-decoration-none">
-         <i class="bi bi-chevron-down fs-1"
-            data-aos="fade-up"
-            data-aos-easing="ease-in-out"
-            data-aos-duration="1000"
-            data-aos-delay="200"
-            data-aos-anchor-placement="top-center"></i>
-      </a>
    </section>
    <a id="about"></a>
    <div class="row position-relative overflow-hidden p-3 p-md-5 m-md-3 bg-light">
@@ -205,10 +192,10 @@
 
    <a id="join"></a>
    <div class="row position-relative p-3 p-md-5 m-md-3 bg-light">
-      <h2 class="text-center display-5 fw-bold" data-aos="fade" data-aos-duration="1000">Join Our Movement</h2>
-      <p class="lead text-center mb-5" data-aos="fade" data-aos-duration="1000">Ready to make a difference? Learn how you can take the first step with SPAN.</p>
+      <h2 class="text-center display-5 fw-bold">Join Our Movement</h2>
+      <p class="lead text-center mb-5">Ready to make a difference? Learn how you can take the first step with SPAN.</p>
 
-      <div class="col-md-6 mx-auto align-items-center" data-aos="fade-right" data-aos-delay="500" data-aos-duration="1000">
+      <div class="col-md-6 mx-auto align-items-center">
          <p class="lead mb-5"><br><br>Members of SPAN gain hands-on experience with policy work, lead national
             initiatives, receive mentorship from professionals, and join a network of ambitious student advocates. We're
             expanding across the U.S. and looking for dedicated students ready to transform the healthcare system.</p>
@@ -218,14 +205,24 @@
          </div>
       </div>
 
-      <div class="col-md-6 mx-auto text-center" data-aos="fade-left" data-aos-delay="500" data-aos-duration="1000">
+      <div class="col-md-6 mx-auto text-center">
          <div style="padding: 1rem; max-width: 600px; margin: auto;">
-            <iframe
-               src="https://docs.google.com/forms/d/e/1FAIpQLSfaeYJhDwZaar4LgNZeJx9oruJLVJ7klBanu0lh_UgLydKHBQ/viewform?embedded=true"
-               width="100%" height="650" frameborder="0" marginheight="0" marginwidth="0" title="Join SPAN Form"
-               loading="lazy" style="border: none;">
-               Loading…
-            </iframe>
+            <p class="text-muted mb-4">Applications are handled via a secure Google Form.</p>
+            <a
+               href="https://docs.google.com/forms/d/e/1FAIpQLSfaeYJhDwZaar4LgNZeJx9oruJLVJ7klBanu0lh_UgLydKHBQ/viewform"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="btn btn-dark btn-lg px-5 mb-3"
+            >
+               Apply Now
+            </a>
+            <p class="small text-muted mb-0">
+               If the form doesn’t open, copy and paste this link:
+               <br />
+               <a href="https://docs.google.com/forms/d/e/1FAIpQLSfaeYJhDwZaar4LgNZeJx9oruJLVJ7klBanu0lh_UgLydKHBQ/viewform" target="_blank" rel="noopener noreferrer">
+                  Google Form Link
+               </a>
+            </p>
          </div>
       </div>
    </div>
@@ -282,6 +279,8 @@
    <footer id="footerContainer" class="footer text-white py-5">
    </footer>
 
+   </div>
+
    <!-- Team Bio Modal -->
    <div class="modal fade" id="bioModal" tabindex="-1" aria-labelledby="bioModalLabel" aria-hidden="true">
       <div class="modal-dialog modal-dialog-centered modal-md">
@@ -308,21 +307,12 @@
 
    <!-- SCRIPTS - defer so parsing isn't blocked. Keep order important: bootstrap -> navbar -> module app scripts -> footer -->
    <script  src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
-   <script  src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 
    <script defer type="module" src="/assets/scripts/script.js"></script>
 
    <!-- React app entry point for bills preview -->
    <script type="module" src="/src/main.jsx"></script>
 
-   <!-- Initialize AOS after DOM is ready and the library has been parsed -->
-   <script>
-      document.addEventListener('DOMContentLoaded', function () {
-         if (window.AOS && typeof AOS.init === 'function') {
-            AOS.init();
-         }
-      });
-   </script>
    <div class="modal fade" id="collaboratorModal" tabindex="-1" aria-labelledby="collaboratorModalLabel" aria-hidden="true">
   <div class="modal-dialog modal-dialog-centered">
     <div class="modal-content">
