@@ -1,0 +1,140 @@
+/* Span homepage: gov/professional "Helvetica-style" redesign */
+
+/* Font stack (closest to gov Helvetica vibe) */
+#spanHomepage {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  color: #333333;
+}
+
+/* Flat dark hero band */
+#spanHomepage .sp-hero-band {
+  background: #003049;
+  color: #ffffff;
+}
+
+#spanHomepage .sp-hero-band .parallax-bg {
+  display: none !important;
+}
+
+#spanHomepage .sp-hero-band h1 {
+  font-family: "Libre Franklin", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  text-shadow: none !important;
+}
+
+#spanHomepage .sp-hero-band p,
+#spanHomepage .sp-hero-band .lead {
+  text-shadow: none !important;
+  max-width: 65ch;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Make sections consistent (Gov sites: whitespace + max width) */
+#spanHomepage .container {
+  max-width: 1140px;
+}
+
+#spanHomepage .bg-light {
+  background: #ffffff !important;
+  margin: 0 !important;
+  padding: 72px 0 !important;
+}
+
+@media (max-width: 768px) {
+  #spanHomepage .bg-light {
+    padding: 56px 0 !important;
+  }
+}
+
+/* Remove card hover lift/shadow gimmicks on the homepage */
+#spanHomepage .impact-card,
+#spanHomepage .impact-card.card {
+  box-shadow: none !important;
+  border: 1px solid #d7d7d7 !important;
+  transition: border-color 160ms ease, background-color 160ms ease;
+}
+
+#spanHomepage .impact-card:hover {
+  transform: none !important;
+  box-shadow: none !important;
+  border-color: #bdbdbd !important;
+}
+
+/* Bill cards: same gov border language */
+#spanHomepage .bill-card-actions .btn,
+#spanHomepage .impact-card .btn {
+  border-radius: 4px;
+}
+
+/* Carousel logos: no hover scale/filter noise */
+#spanHomepage .school-logo {
+  filter: none !important;
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+#spanHomepage .school-logo:hover {
+  filter: none !important;
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+/* Typography for section headings */
+#spanHomepage h2,
+#spanHomepage h3,
+#spanHomepage h4,
+#spanHomepage h5 {
+  font-family: "Libre Franklin", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  letter-spacing: -0.015em;
+}
+
+/* Dark hero CTAs should look like gov buttons (no shadows) */
+#spanHomepage .sp-hero-band .btn {
+  box-shadow: none !important;
+  border-radius: 4px;
+}
+
+#spanHomepage .sp-hero-band .btn-outline-light {
+  border-color: rgba(255, 255, 255, 0.85);
+}
+
+/* Links: underline for clear affordance (but not buttons) */
+#spanHomepage a:not(.btn) {
+  color: #003049;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
+
+#spanHomepage a:not(.btn):hover {
+  text-decoration-thickness: 2px;
+}
+
+/* Buttons on dark hero should not have cream-ish text */
+#spanHomepage .sp-hero-band .btn-outline-light {
+  color: #ffffff !important;
+}
+
+/* Forms: simple gov input look */
+#spanHomepage .form-control,
+#spanHomepage textarea.form-control {
+  border-radius: 4px;
+  border-color: #d7d7d7;
+}
+
+/* Hide the old parallax scroll indicator (we’re flat now) */
+#spanHomepage .scroll-indicator {
+  display: none !important;
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  #spanHomepage * {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
